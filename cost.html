@@ -21,7 +21,17 @@
       </div>
       <div class="input-group name-group">
         <label>名称</label>
-        <input type="text" id="inputName" placeholder="例：交通費">
+        <input type="text" id="inputName" placeholder="名称を入力">
+      </div>
+      <div class="input-group category-group">
+        <label>カテゴリー</label>
+        <select id="inputCategory">
+          <option value="店舗">店舗</option>
+          <option value="課金">課金</option>
+          <option value="EC">EC</option>
+          <option value="サブスク">サブスク</option>
+          <option value="その他">その他</option>
+        </select>
       </div>
       <div class="input-group amount-group">
         <label>金額（円）</label>
@@ -41,6 +51,14 @@
       </div>
     </div>
 
+    <div class="filter-tabs">
+      <button class="filter-btn active" onclick="setFilter('all', this)">全て</button>
+      <button class="filter-btn" onclick="setFilter('店舗', this)">店舗</button>
+      <button class="filter-btn" onclick="setFilter('課金', this)">課金</button>
+      <button class="filter-btn" onclick="setFilter('EC', this)">EC</button>
+      <button class="filter-btn" onclick="setFilter('その他', this)">その他</button>
+    </div>
+
     <div id="tableWrap">
       <p class="empty-msg">まだデータがありません</p>
     </div>
@@ -49,6 +67,8 @@
       <span>合計</span>
       <span class="amount" id="totalAmount">¥0</span>
     </div>
+  </div>
+  <div class="monthly-card" id="monthlyWrap">
   </div>
 
 </div>

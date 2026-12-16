@@ -53,12 +53,14 @@ header {
 }
 
 .input-group.date-group { flex: 0 0 160px; }
-.input-group.name-group { flex: 1 1 200px; }
+.input-group.name-group { flex: 1 1 160px; }
+.input-group.category-group { flex: 0 0 130px; }
 .input-group.amount-group { flex: 0 0 150px; }
 
 input[type="date"],
 input[type="text"],
-input[type="number"] {
+input[type="number"],
+select {
     padding: 10px 12px;
     border: 1.5px solid #dce1e7;
     border-radius: 7px;
@@ -182,4 +184,122 @@ td.col-del    { text-align: center; width: 80px; }
     .input-group.name-group,
     .input-group.amount-group { flex: 1 1 100%; }
     .btn-save { width: 100%; }
+}
+
+.alert-row {
+    color: #d93025;
+    font-weight: bold;
+}
+
+/* 月次集計カード */
+.monthly-card {
+    background: #fff;
+    border-radius: 10px;
+    padding: 24px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+    margin-top: 24px;
+}
+
+/* 月次集計ヘッダー */
+.monthly-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 16px;
+}
+
+.monthly-header h2 {
+    font-size: 1rem;
+    font-weight: 700;
+    color: #2c3e50;
+}
+
+.period-tabs {
+    display: flex;
+    gap: 8px;
+}
+
+.period-btn {
+    padding: 5px 14px;
+    border: 1.5px solid #dce1e7;
+    border-radius: 20px;
+    background: #f6f8fa;
+    color: #555;
+    font-size: 0.82rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.period-btn:hover {
+    background: #e8f0fe;
+    border-color: #3498db;
+    color: #2980b9;
+}
+
+.period-btn.active {
+    background: #3498db;
+    border-color: #3498db;
+    color: #fff;
+}
+
+/* フィルタータブ */
+.filter-tabs {
+    display: flex;
+    gap: 8px;
+    margin-bottom: 16px;
+    flex-wrap: wrap;
+}
+
+.filter-btn {
+    padding: 6px 16px;
+    border: 1.5px solid #dce1e7;
+    border-radius: 20px;
+    background: #f6f8fa;
+    color: #555;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.15s, color 0.15s, border-color 0.15s;
+}
+
+.filter-btn:hover {
+    background: #e8f0fe;
+    border-color: #3498db;
+    color: #2980b9;
+}
+
+.filter-btn.active {
+    background: #3498db;
+    border-color: #3498db;
+    color: #fff;
+}
+
+/* カテゴリーバッジ */
+td.col-category { width: 90px; }
+
+.cat-badge {
+    display: inline-block;
+    padding: 2px 10px;
+    border-radius: 12px;
+    font-size: 0.78rem;
+    font-weight: 600;
+}
+
+.cat-badge.cat-店舗   { background: #e8f5e9; color: #2e7d32; }
+.cat-badge.cat-課金   { background: #fff3e0; color: #e65100; }
+.cat-badge.cat-EC     { background: #e3f2fd; color: #1565c0; }
+.cat-badge.cat-サブスク { background: #fce4ec; color: #880e4f; }
+.cat-badge.cat-その他  { background: #f3e5f5; color: #6a1b9a; }
+
+.auto-badge {
+    display: inline-block;
+    padding: 1px 6px;
+    border-radius: 8px;
+    font-size: 0.7rem;
+    font-weight: 600;
+    background: #ecf0f1;
+    color: #95a5a6;
+    vertical-align: middle;
+    margin-left: 4px;
 }
